@@ -1,5 +1,7 @@
 # Git Lab Project
-Goal: Learn Git branching, merging and conflict resolution.
+
+Goal: Learn Git branching, merging, conflict resolution, Git collaboration and version control workflows.
+
 Setup: Install Git & clone or initialize the repo.
 
 ## Setup Notes
